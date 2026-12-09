@@ -184,10 +184,15 @@
   height: 200px;
   width: auto;
   margin-left: 200px;
+  float: right;
 }
 
 .page-footer h3 {
   font-weight: bold;
+}
+
+.page-footer {
+  color: #000;
 }
 
 .why-choose {
@@ -211,4 +216,8 @@
   height: auto;
   object-fit: contain;
   margin-bottom: 50px;
+}
+
+.contact-info {
+  margin-top: 70px;
 }
