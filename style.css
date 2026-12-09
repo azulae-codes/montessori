@@ -157,12 +157,12 @@
 }
 
 .footer-image{
-  border-radius: 50%;
+  border-radius: 30%;
   height: 200px; 
   width: auto;
 }
 
 .page-footer h3{
-  text-decoration: bold;
+  font-weight: bold;
 }
 
