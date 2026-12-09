@@ -76,6 +76,8 @@
   text-align: right;
   transition: opacity 0.3s ease-in-out;
   font-size: 22px;
+  padding-top: 40px;
+  padding-bottom: 40px;
 }
 
 .nav-item:hover {
@@ -110,6 +112,7 @@
 
 .info-text {
   padding: 30px;
+  width: 600px;
 }
 
 .info-text h1 {
@@ -118,23 +121,25 @@
 
 .info-text p {
   font-size: 1.4rem;
+  padding-bottom: 50px;
 }
 
 .info-image {
   width: 550px;
   height: 500px;
   border-radius: 100%;
-  float: right;
+  float: left;
 }
 
 .btn-outline-light {
   background-color: #7bb5b2;
   color: #ffffff;
   font-size: 1rem;
+  margin-left: 20px;
 }
 
 .divider {
-  border: 9px solid #2e3234;
+  border: 6px solid #2e3234;
 }
 
 .page-footer {
@@ -171,12 +176,14 @@
   text-align: center;
   padding: 50px;
   font-family: "Agrave Pro", serif;
+  margin-top: 50px;
+  margin-bottom: 50px;
 }
 
 .footer-image {
-  border-radius: 30%;
   height: 200px;
   width: auto;
+  margin-left: 200px;
 }
 
 .page-footer h3 {
@@ -184,9 +191,11 @@
 }
 
 .why-choose {
+  margin-top: 100px;
   padding: 20px;
   text-align: center;
   font-size: 3rem;
+  margin-bottom: 40px;
 }
 
 .row1 {
@@ -201,4 +210,5 @@
   width: auto;
   height: auto;
   object-fit: contain;
+  margin-bottom: 50px;
 }
