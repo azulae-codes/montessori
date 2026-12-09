@@ -61,7 +61,7 @@
 }
 
 .nav-image {
-  height: 100px;
+  height: auto;
   width: auto;
   margin-right: 10px;
   margin-left: 50px;
@@ -82,7 +82,7 @@
 .quote {
   padding: 50px;
 }
-.quote h1{
+h1.quote{
   font-family: "Sue Ellen Francisco", cursive;
   font-size: 100px;
   text-align: center;
@@ -90,7 +90,7 @@
   color: #7bb5b2
 }
 
-.quote p{
+p.quote{
   font-family: "Playfair", cursive;
   font-size: 30px;
   text-align: center;
@@ -108,7 +108,7 @@
   padding: 30px;
 }
 
-.info-text p{
+p.info-text {
   font-size: 1.4rem
 }
 
@@ -120,7 +120,8 @@
 
 .btn-outline-primary{
   background-color: #7BB5B2
-  color: #FFF
+  color: #FFF;
+  font-size: 1rem
 }
 
 .divider{
