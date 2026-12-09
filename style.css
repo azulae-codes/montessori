@@ -185,6 +185,7 @@
 }
 
 .lmao{
-  width: auto
-  height: auto
+  width: auto;
+  height: auto;
+  object-fit: contain;
 }
