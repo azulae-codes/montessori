@@ -108,6 +108,10 @@
   padding: 30px;
 }
 
+.info-text p{
+  font-size: 2rem
+}
+
 .info-image {
   width: 500px;
   height: 500px;
