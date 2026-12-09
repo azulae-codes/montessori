@@ -63,7 +63,6 @@
 .nav-image {
   height: 100px;
   width: auto;
-  margin-right: 10px;
   margin-left: 50px;
   padding: 5px;
   margin-right: 30px;
@@ -72,11 +71,11 @@
 .nav-item {
   font-family: "Agrave Pro", serif;
   text-align: right;
+  transition: opacity 0.3s ease-in-out;
 }
 
 .nav-item:hover {
   transition: fadeIn 2s ease-in-out;
-  text-decoration: underline;
 }
 
 .quote {
@@ -87,7 +86,7 @@
   font-size: 100px;
   text-align: center;
   margin-top: 20px;
-  color: #7bb5b2
+  color: #7bb5b2;
 }
 
 .quote p{
@@ -129,5 +128,5 @@
 }
 
 .page-footer{
-  background-color: #7BB5B2
+  background-color: #7BB5B2;
 }
