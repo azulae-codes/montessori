@@ -72,10 +72,10 @@
 .nav-item {
   font-family: "Agrave Pro", serif;
   text-align: right;
-  transition: fadeIn 2s ease-in-out;
 }
 
 .nav-item:hover {
+  transition: fadeIn 2s ease-in-out;
   text-decoration: underline;
 }
 
@@ -113,7 +113,7 @@
 }
 
 .info-image {
-  width: 500px;
+  width: 550px;
   height: 500px;
   border-radius: 100%;
 }
