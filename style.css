@@ -108,7 +108,7 @@
   padding: 30px;
 }
 
-info-text p{
+.info-text p{
   font-size: 1.4rem;
 }
 
@@ -120,7 +120,7 @@ info-text p{
 
 .btn-outline-primary{
   background-color: #7BB5B2;
-  color: #FFF;
+  color: #ffffff;
   font-size: 1rem;
 }
 
