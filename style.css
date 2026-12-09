@@ -61,7 +61,7 @@
 }
 
 .nav-image {
-  height: 10px;
+  height: 100px;
   width: auto;
   margin-right: 10px;
   margin-left: 50px;
@@ -109,7 +109,7 @@
 }
 
 .info-text p{
-  font-size: 2rem
+  font-size: 1.4rem
 }
 
 .info-image {
