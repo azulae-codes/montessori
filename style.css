@@ -151,3 +151,7 @@
     radial-gradient(21.49px at 50% calc(100% + 9px),#0000 calc(99% - 8px),#000 calc(101% - 8px) 99%,#0000 101%) calc(50% - 30px) calc(50% - 11.5px + .5px)/60px 23px repeat-x,
     radial-gradient(21.49px at 50% -9px,#0000 calc(99% - 8px),#000 calc(101% - 8px) 99%,#0000 101%) 50% calc(50% + 11.5px)/60px 23px repeat-x;
 }
+
+.acknowledgement{
+  text-align: center;
+}
