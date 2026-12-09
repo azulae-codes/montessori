@@ -110,6 +110,10 @@
   padding: 30px;
 }
 
+.info-text h1{
+  font-family: "Short Stack", cursive;
+}
+
 .info-text p{
   font-size: 1.4rem;
 }
