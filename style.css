@@ -95,7 +95,7 @@ p.quote{
   font-size: 30px;
   text-align: center;
   margin-top: 20px;
-  color: #000
+  color: #000;
 }
 
 .info {
@@ -109,7 +109,7 @@ p.quote{
 }
 
 p.info-text {
-  font-size: 1.4rem
+  font-size: 1.4rem;
 }
 
 .info-image {
@@ -119,11 +119,15 @@ p.info-text {
 }
 
 .btn-outline-primary{
-  background-color: #7BB5B2
+  background-color: #7BB5B2;
   color: #FFF;
-  font-size: 1rem
+  font-size: 1rem;
 }
 
 .divider{
-  border: 2px solid #2E3234
+  border: 2px solid #2E3234;
+}
+
+.page-footer{
+  background-color: #7BB5B2
 }
