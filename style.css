@@ -160,4 +160,9 @@
   border-radius: 20%
   height: 75px; 
   width: auto;
-  ]
+}
+
+.page-footer h3{
+  text-decoration: bold
+}
+
