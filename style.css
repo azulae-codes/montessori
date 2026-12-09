@@ -75,7 +75,7 @@
   font-family: "Agrave Pro", serif;
   text-align: right;
   transition: opacity 0.3s ease-in-out;
-  font-size: 22px;
+  font-size: 18px;
   padding-top: 40px;
   padding-bottom: 40px;
 }
@@ -220,4 +220,15 @@
 
 .contact-info {
   margin-top: 70px;
+}
+
+.fa-instagram {
+  margin-left: 20px;
+  font-size: 20px;
+  color: #000;
+  transition: color 0.3s ease-in-out;
+}
+
+.fa-instagram:hover {
+  color: #7bb5b2;
 }
