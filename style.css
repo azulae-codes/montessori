@@ -75,17 +75,18 @@
   font-family: "Agrave Pro", serif;
   text-align: right;
   transition: opacity 0.3s ease-in-out;
-  font-size: 30px
+  font-size: 22px;
 }
 
 .nav-item:hover {
-  transition: fadeIn 2s ease-in-out;
+  transition: fadeIn 3s ease-in-out;
+  text-decoration: underline;
 }
 
 .quote {
   padding: 50px;
 }
-.quote h1{
+.quote h1 {
   font-family: "Sue Ellen Francisco", cursive;
   font-size: 100px;
   text-align: center;
@@ -93,7 +94,7 @@
   color: #7bb5b2;
 }
 
-.quote p{
+.quote p {
   font-family: "Playfair", cursive;
   font-size: 30px;
   text-align: center;
@@ -111,11 +112,11 @@
   padding: 30px;
 }
 
-.info-text h1{
+.info-text h1 {
   font-family: "Short Stack", cursive;
 }
 
-.info-text p{
+.info-text p {
   font-size: 1.4rem;
 }
 
@@ -126,65 +127,77 @@
   float: right;
 }
 
-.btn-outline-light{
-  background-color: #7BB5B2;
+.btn-outline-light {
+  background-color: #7bb5b2;
   color: #ffffff;
   font-size: 1rem;
 }
 
-.divider{
-  border: 9px solid #2E3234;
+.divider {
+  border: 9px solid #2e3234;
 }
 
-.page-footer{
-  background-color: #7BB5B2;
+.page-footer {
+  background-color: #7bb5b2;
   padding: 30px;
 }
 
-.divider-2{
-  color: #2E3234;
-  background-color: #2E3234;
+.divider-2 {
+  color: #2e3234;
+  background-color: #2e3234;
   width: 100%;
   height: 24px;
 }
 
 .divider-2 {
-  mask: 
-    radial-gradient(21.49px at 50% calc(100% + 9px),#0000 calc(99% - 8px),#000 calc(101% - 8px) 99%,#0000 101%) calc(50% - 30px) calc(50% - 11.5px + .5px)/60px 23px repeat-x,
-    radial-gradient(21.49px at 50% -9px,#0000 calc(99% - 8px),#000 calc(101% - 8px) 99%,#0000 101%) 50% calc(50% + 11.5px)/60px 23px repeat-x;
+  mask:
+    radial-gradient(
+        21.49px at 50% calc(100% + 9px),
+        #0000 calc(99% - 8px),
+        #000 calc(101% - 8px) 99%,
+        #0000 101%
+      )
+      calc(50% - 30px) calc(50% - 11.5px + 0.5px) / 60px 23px repeat-x,
+    radial-gradient(
+        21.49px at 50% -9px,
+        #0000 calc(99% - 8px),
+        #000 calc(101% - 8px) 99%,
+        #0000 101%
+      )
+      50% calc(50% + 11.5px) / 60px 23px repeat-x;
 }
 
-.acknowledgement{
+.acknowledgement {
   text-align: center;
   padding: 50px;
   font-family: "Agrave Pro", serif;
 }
 
-.footer-image{
+.footer-image {
   border-radius: 30%;
-  height: 200px; 
+  height: 200px;
   width: auto;
 }
 
-.page-footer h3{
+.page-footer h3 {
   font-weight: bold;
 }
 
-.why-choose{
+.why-choose {
   padding: 20px;
   text-align: center;
   font-size: 3rem;
 }
 
-.row1{
-  padding: 10px
+.row1 {
+  padding: 10px;
 }
 
-.row2{
-  padding: 10px
+.row2 {
+  padding: 10px;
 }
 
-.lmao{
+.lmao {
   width: auto;
   height: auto;
   object-fit: contain;
