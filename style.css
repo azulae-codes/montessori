@@ -61,7 +61,7 @@
 }
 
 .nav-image {
-  height: auto;
+  height: 100px;
   width: auto;
   margin-right: 10px;
   margin-left: 50px;
@@ -125,7 +125,7 @@ p.info-text {
 }
 
 .divider{
-  border: 2px solid #2E3234;
+  border: 15px solid #2E3234;
 }
 
 .page-footer{
